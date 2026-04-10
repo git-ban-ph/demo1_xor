@@ -1,0 +1,57 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+vtestbench
+!s110 1775789913
+!i10b 1
+!s100 2=ZXCBJz2E^]=0hO0iUP>3
+Z0 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I3T1SXTZ6Q?lmmd^S9MBRO3
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dC:/Users/abeln/Documents/FPGA_demo/demo1_xor
+w1775789589
+8C:/Users/abeln/Documents/FPGA_demo/demo1_xor/testbench.v
+FC:/Users/abeln/Documents/FPGA_demo/demo1_xor/testbench.v
+!i122 0
+L0 2 26
+Z3 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1775789913.000000
+!s107 C:/Users/abeln/Documents/FPGA_demo/demo1_xor/testbench.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/abeln/Documents/FPGA_demo/demo1_xor/testbench.v|
+!i113 1
+Z4 o-work work
+Z5 tCvgOpt 0
+vxor_gate
+!s110 1775789992
+!i10b 1
+!s100 KU;oYG6gl=0o2oI;Z1<QX3
+R0
+I?HbA;28EO2nOhgh8?@aWm2
+R1
+R2
+w1775788209
+8C:/Users/abeln/Documents/FPGA_demo/demo1_xor/xor_gate.v
+FC:/Users/abeln/Documents/FPGA_demo/demo1_xor/xor_gate.v
+!i122 1
+L0 13 20
+R3
+r1
+!s85 0
+31
+!s108 1775789992.000000
+!s107 C:/Users/abeln/Documents/FPGA_demo/demo1_xor/xor_gate.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/abeln/Documents/FPGA_demo/demo1_xor/xor_gate.v|
+!i113 1
+R4
+R5
